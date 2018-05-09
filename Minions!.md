@@ -1,5 +1,5 @@
 # Minions!
-Minions are an extremely useful companion that will automatically do tasks for you! They can be acquired through /token shop minions OR from /buy. They require an input and output chest, and will only eat Cooked Beef. (Steak)
+Minions are an extremely useful companion that will automatically do tasks for you! They can be acquired through /token shop minions OR from /buy. They require an input and output chest, and will only eat **Cooked Chicken** or **Cooked Beef**. (Steak)
 Here is a list of Minions and what they do! 
 
 **Miner** - 
