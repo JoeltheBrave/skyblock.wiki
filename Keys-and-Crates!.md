@@ -5,4 +5,4 @@ We allow our users to earn/buy **keys** to use at /warp crates. If you are inter
                  
 Alternatively, you can click [Our store's key page.](https://store.skyblock.earth/category/1116355)
 
-We have **sales** quite frequently, so don't miss out on exciting **abilities** and **prizes** to be won!
+We have **sales** quite frequently, so don't miss out on exciting **abilities** and **prizes** to be got!
